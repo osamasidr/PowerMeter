@@ -1,0 +1,15 @@
+# بيانات المستخدم الشخصية — لا ترفعها
+# Personal user data — never commit
+PowerMeter/config.json
+PowerMeter/usage.json
+PowerMeter/calibration.json
+PowerMeter/status.json
+PowerMeter/error.log
+PowerMeter/show.request
+PowerMeter/restart.request
+PowerMeter/فحص الجهاز.txt
+PowerMeter/التقارير اليومية/
+*.pdf
+*.xlsx
+__pycache__/
+*.pyc

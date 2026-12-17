@@ -1,0 +1,27 @@
+Power Meter - third-party components
+====================================
+
+Power Meter itself is MIT-licensed (see LICENSE). It bundles the following
+components, unmodified unless noted, in PowerMeter/vendor and PowerMeter/fonts.
+Each keeps its own license; full texts are in PowerMeter/licenses/.
+
+Component            Version  License        Project
+-------------------  -------  -------------  ---------------------------------------------
+IBM Plex Sans Arabic  -       SIL OFL 1.1    https://github.com/IBM/plex
+  (modified for this app: zero-width glyphs were added for bidi control
+   characters, and Arabic-Indic digits are mapped to Latin digit glyphs.
+   The modified fonts remain under the SIL Open Font License 1.1.)
+pystray              0.19.5   LGPL-3.0       https://github.com/moses-palmer/pystray
+  (shipped as Python source; a small built-in stand-in replaces Pillow for icons)
+python-bidi          0.4.2    LGPL-3.0       https://github.com/MeirKriheli/python-bidi
+arabic-reshaper      3.1.0    MIT            https://github.com/mpcabd/python-arabic-reshaper
+reportlab            5.1.3    BSD            https://www.reportlab.com/
+openpyxl             -        MIT            https://foss.heptapod.net/openpyxl/openpyxl
+et_xmlfile           2.0.0    MIT            https://foss.heptapod.net/openpyxl/et_xmlfile
+six                  1.17.0   MIT            https://github.com/benjaminp/six
+
+LGPL note: pystray and python-bidi are included as plain Python source files,
+so you can inspect, modify or replace them directly in PowerMeter/vendor.
+
+Python itself is not bundled. The setup scripts download the official installer
+from python.org (or winget), which is under the PSF License.
