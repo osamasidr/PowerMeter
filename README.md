@@ -1,6 +1,14 @@
 # ⚡ Power Meter — عدّاد الكهرباء
 
 <p align="center">
+  <a href="https://github.com/osamasidr/PowerMeter/releases/download/v1.0/PowerMeter-1.0.zip">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%7C%20Download-PowerMeter%201.0-2ea043?style=for-the-badge&logo=windows&logoColor=white" alt="Download PowerMeter 1.0" height="44">
+  </a>
+  <br>
+  <sub>Windows 10/11 · 26 MB · <a href="https://github.com/osamasidr/PowerMeter/releases/latest">كل الإصدارات · All releases</a></sub>
+</p>
+
+<p align="center">
   <img src="docs/screenshot-ar.png" width="820" alt="Power Meter (Arabic, dark)">
 </p>
 
